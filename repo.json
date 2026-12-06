@@ -1,0 +1,8 @@
+{
+    "name": "HDFilmCehennemi Tek Site",
+    "description": "Yalnızca hdfilmcehennemi.nl eklentisini içeren CloudStream deposu",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/ailantus/HDFilmCehennemi-CloudStream/builds/plugins.json"
+    ]
+}
