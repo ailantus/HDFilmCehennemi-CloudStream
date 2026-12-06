@@ -3,3 +3,4 @@ build/
 HDFilmCehennemi/build/
 *.cs3
 local.properties
+.kotlin/
