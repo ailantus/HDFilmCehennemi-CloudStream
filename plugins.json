@@ -1,0 +1,24 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.nl&sz=%size%",
+        "fileHash": "sha256-b3c26ec3a2d1874e3e7c69db9d5e15e1dce8497eb81af258cf545377ed975585",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ailantus/HDFilmCehennemi-CloudStream",
+        "fileSize": 20100,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "hexated",
+            "keyiflerolsun"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 18,
+        "internalName": "HDFilmCehennemi",
+        "description": "Yaln\u0131zca hdfilmcehennemi.nl kullanan CloudStream eklentisi \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ve dizi.",
+        "url": "https://raw.githubusercontent.com/ailantus/HDFilmCehennemi-CloudStream/builds/HDFilmCehennemi.cs3",
+        "name": "HDFilmCehennemi"
+    }
+]
